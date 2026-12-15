@@ -1,6 +1,6 @@
 # DinoHatch
 
-[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?logo=minecraft&logoColor=white)](https://www.minecraft.net/)
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.1%20%7C%2026.1.2-62B47A?logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![Mod Loaders](https://img.shields.io/badge/Loaders-Fabric%20%7C%20Forge%20%7C%20NeoForge-orange)](#installation)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CurseForge Downloads](https://img.shields.io/curseforge/dt/%5BCURSEFORGE_SLUG%5D?logo=curseforge&label=CurseForge%20Downloads)](https://www.curseforge.com/minecraft/mc-mods/)
@@ -28,7 +28,14 @@ DinoHatch brings prehistoric creatures and a legendary wyvern to Minecraft. Dig 
 
 ## Installation
 
-Use Minecraft **1.21.1** and install the matching loader. Install the required dependencies for your loader:
+Available project versions and loader builds:
+
+| Minecraft version | Loader builds |
+| --- | --- |
+| 1.21.1 | Fabric, Forge, NeoForge (built from the root project) |
+| 26.1.2 | Fabric, NeoForge (version-specific project and JARs) |
+
+No 26.1, 26.1.1, or 26.2 build is currently included. Choose the Minecraft version and matching DinoHatch JAR for your loader. For Minecraft **1.21.1**, install these dependencies:
 
 | Loader | Required dependencies |
 | --- | --- |
