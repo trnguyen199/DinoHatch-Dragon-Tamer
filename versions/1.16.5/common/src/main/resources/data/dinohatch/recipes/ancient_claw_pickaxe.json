@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    " B ",
+    " B "
+  ],
+  "key": {
+    "C": {
+      "item": "dinohatch:ancient_claw"
+    },
+    "B": {
+      "item": "dinohatch:fossil_bone"
+    }
+  },
+  "result": {
+    "item": "dinohatch:ancient_claw_pickaxe",
+    "count": 1
+  }
+}

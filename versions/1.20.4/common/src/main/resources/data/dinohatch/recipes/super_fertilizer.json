@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dinohatch:crushed_fossil"
+    },
+    {
+      "item": "dinohatch:crushed_fossil"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "item": "dinohatch:super_fertilizer",
+    "count": 2
+  }
+}

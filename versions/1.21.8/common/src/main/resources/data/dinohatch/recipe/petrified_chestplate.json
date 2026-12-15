@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "P": "dinohatch:petrified_scale"
+  },
+  "result": {
+    "id": "dinohatch:petrified_chestplate",
+    "count": 1
+  }
+}

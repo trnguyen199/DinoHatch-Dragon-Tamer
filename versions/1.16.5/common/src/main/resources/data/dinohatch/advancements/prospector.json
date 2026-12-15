@@ -1,0 +1,25 @@
+{
+  "parent": "dinohatch:root",
+  "display": {
+    "icon": {
+      "item": "dinohatch:amber_shard"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.prospector.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.prospector.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "got_amber": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "item": "dinohatch:amber_shard" }
+        ]
+      }
+    }
+  }
+}

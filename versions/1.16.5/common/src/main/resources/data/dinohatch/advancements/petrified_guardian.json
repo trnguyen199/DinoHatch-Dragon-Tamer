@@ -1,0 +1,28 @@
+{
+  "parent": "dinohatch:prospector",
+  "display": {
+    "icon": {
+      "item": "dinohatch:petrified_chestplate"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.petrified_guardian.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.petrified_guardian.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "full_set": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "item": "dinohatch:petrified_helmet" },
+          { "item": "dinohatch:petrified_chestplate" },
+          { "item": "dinohatch:petrified_leggings" },
+          { "item": "dinohatch:petrified_boots" }
+        ]
+      }
+    }
+  }
+}

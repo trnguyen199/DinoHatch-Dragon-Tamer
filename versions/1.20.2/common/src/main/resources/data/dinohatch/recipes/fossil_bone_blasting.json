@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "dinohatch:crushed_fossil"
+  },
+  "result": "dinohatch:fossil_bone",
+  "experience": 0.5,
+  "cookingtime": 100
+}

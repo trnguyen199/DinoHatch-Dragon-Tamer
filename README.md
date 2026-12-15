@@ -1,0 +1,65 @@
+# DinoHatch
+
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?logo=minecraft&logoColor=white)](https://www.minecraft.net/)
+[![Mod Loaders](https://img.shields.io/badge/Loaders-Fabric%20%7C%20Forge%20%7C%20NeoForge-orange)](#installation)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CurseForge Downloads](https://img.shields.io/curseforge/dt/%5BCURSEFORGE_SLUG%5D?logo=curseforge&label=CurseForge%20Downloads)](https://www.curseforge.com/minecraft/mc-mods/)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](<https://discord.gg/[DISCORD_INVITE]>)
+
+DinoHatch brings prehistoric creatures and a legendary wyvern to Minecraft. Dig up fossils, awaken dormant eggs in an incubator, then hatch, befriend, and ride creatures across land, sea, and sky.
+
+## Features
+
+- Discover fossil-bearing stone, fossils, and dormant eggs.
+- Use an Egg Incubator to awaken dormant eggs before hatching them.
+- Raise five creatures: Tyrannosaurus, Velociraptor, Plesiosaur, Quetzalcoatlus, and the Ignis Wyvern.
+- Tame and ride adult creatures, with species-specific abilities and growth.
+- Explore the mod in English or Vietnamese.
+
+## Showcase
+
+<!-- Replace these placeholders with screenshots or GIFs and commit the media files. -->
+
+| In-game showcase | Creature showcase |
+| --- | --- |
+| `Add a screenshot or GIF here` | `Add a screenshot or GIF here` |
+
+<!-- Example: ![DinoHatch showcase](docs/images/showcase.gif) -->
+
+## Installation
+
+Use Minecraft **1.21.1** and install the matching loader. Install the required dependencies for your loader:
+
+| Loader | Required dependencies |
+| --- | --- |
+| Fabric | Fabric Loader 0.17.2, Fabric API 0.116.18+1.21.1, and GeckoLib 4.8.4 |
+| Forge | Minecraft Forge 52.1.2 and GeckoLib 4.8.4 |
+| NeoForge | NeoForge 21.1.267 and GeckoLib 4.8.4 |
+
+Download the DinoHatch JAR built for your loader and place it, along with its dependencies, in your Minecraft `mods` folder. Do not mix JARs made for different loaders.
+
+## Build from source
+
+Requirements: Java 21. Clone the repository and run the Gradle wrapper from the project root:
+
+```bash
+./gradlew build
+```
+
+On Windows, use:
+
+```powershell
+.\gradlew.bat build
+```
+
+The loader-specific JARs are generated under each module's `build/libs/` directory (`fabric`, `forge`, and `neoforge`).
+
+## Community
+
+CurseForge: replace `[CURSEFORGE_SLUG]` in the downloads badge with your CurseForge project ID and link this section to the project page.
+
+Discord: replace `[DISCORD_INVITE]` in the badge link with your server's invite code.
+
+## License
+
+DinoHatch is licensed under the MIT License. See [LICENSE](LICENSE).

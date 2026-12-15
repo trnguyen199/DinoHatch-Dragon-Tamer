@@ -1,0 +1,25 @@
+{
+  "parent": "dinohatch:find_egg",
+  "display": {
+    "icon": {
+      "item": "dinohatch:hatching_dragon_egg"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.incubator_master.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.incubator_master.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "got_hatching_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "item": "dinohatch:hatching_dragon_egg" }
+        ]
+      }
+    }
+  }
+}

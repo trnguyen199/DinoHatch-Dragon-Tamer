@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "PIP",
+    "L L"
+  ],
+  "key": {
+    "P": {
+      "item": "dinohatch:petrified_scale"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "item": "dinohatch:prehistoric_armor",
+    "count": 1
+  }
+}

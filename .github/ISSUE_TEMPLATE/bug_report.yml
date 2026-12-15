@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a problem with DinoHatch.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, check that the issue also occurs with the latest DinoHatch version and its required dependencies.
+  - type: input
+    id: minecraft_version
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: DinoHatch version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mod_loader
+    attributes:
+      label: Mod loader
+      options:
+        - Fabric
+        - Forge
+        - NeoForge
+    validations:
+      required: true
+  - type: textarea
+    id: other_mods
+    attributes:
+      label: Other mods installed
+      description: Include their names and versions, especially Fabric API and GeckoLib.
+      placeholder: |
+        - Fabric API 0.116.18+1.21.1
+        - GeckoLib 4.8.4
+    validations:
+      required: true
+  - type: textarea
+    id: bug_description
+    attributes:
+      label: What happened?
+      description: Describe what you expected to happen and the steps to reproduce the issue.
+      placeholder: Steps to reproduce...
+    validations:
+      required: true
+  - type: input
+    id: crash_log
+    attributes:
+      label: Crash or game log link
+      description: Upload the log to mclo.gs or Pastebin and share the link. Do not paste the full log here.
+      placeholder: "https://mclo.gs/..."
+    validations:
+      required: true

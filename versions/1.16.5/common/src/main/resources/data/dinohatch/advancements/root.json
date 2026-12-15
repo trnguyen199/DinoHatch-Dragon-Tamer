@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "item": "dinohatch:fossil_bone"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.root.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.root.desc"
+    },
+    "background": "minecraft:textures/block/stone_bricks.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_crushed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "item": "dinohatch:crushed_fossil" } ] }
+    },
+    "has_bone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "item": "dinohatch:fossil_bone" } ] }
+    },
+    "has_amber": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "item": "dinohatch:amber_shard" } ] }
+    },
+    "has_compendium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "item": "dinohatch:dino_compendium" } ] }
+    }
+  },
+  "requirements": [
+    [
+      "has_crushed",
+      "has_bone",
+      "has_amber",
+      "has_compendium"
+    ]
+  ]
+}

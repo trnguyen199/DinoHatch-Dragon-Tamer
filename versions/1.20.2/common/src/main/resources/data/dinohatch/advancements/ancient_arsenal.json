@@ -1,0 +1,39 @@
+{
+  "parent": "dinohatch:prospector",
+  "display": {
+    "icon": {
+      "item": "dinohatch:ancient_claw_sword"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.ancient_arsenal.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.ancient_arsenal.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "dinohatch:ancient_claw_sword" ] }
+        ]
+      }
+    },
+    "has_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "dinohatch:ancient_claw_pickaxe" ] }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_sword",
+      "has_pickaxe"
+    ]
+  ]
+}

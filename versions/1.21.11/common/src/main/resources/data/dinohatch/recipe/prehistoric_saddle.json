@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "PSP",
+    " I "
+  ],
+  "key": {
+    "L": "minecraft:leather",
+    "P": "dinohatch:petrified_scale",
+    "S": "minecraft:saddle",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "dinohatch:prehistoric_saddle",
+    "count": 1
+  }
+}

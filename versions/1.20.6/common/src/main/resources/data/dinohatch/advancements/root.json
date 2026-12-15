@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "dinohatch:fossil_bone"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.root.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.root.desc"
+    },
+    "background": "minecraft:textures/block/deepslate_tiles.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_fossil": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dinohatch:crushed_fossil",
+              "dinohatch:fossil_bone",
+              "dinohatch:amber_shard",
+              "dinohatch:dino_compendium"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

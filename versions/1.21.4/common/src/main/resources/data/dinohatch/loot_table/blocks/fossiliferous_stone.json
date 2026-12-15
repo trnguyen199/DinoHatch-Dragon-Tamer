@@ -1,0 +1,164 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "dinohatch:fossiliferous_stone",
+              "conditions": [
+                {
+                  "condition": "minecraft:match_tool",
+                  "predicate": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "minecraft:silk_touch",
+                          "levels": {
+                            "min": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "dinohatch:crushed_fossil",
+                  "weight": 45,
+                  "functions": [
+                    {
+                      "function": "minecraft:apply_bonus",
+                      "enchantment": "minecraft:fortune",
+                      "formula": "minecraft:ore_drops"
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "dinohatch:amber_shard",
+                  "weight": 25,
+                  "functions": [
+                    {
+                      "function": "minecraft:apply_bonus",
+                      "enchantment": "minecraft:fortune",
+                      "formula": "minecraft:ore_drops"
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "dinohatch:ancient_claw",
+                  "weight": 12,
+                  "functions": [
+                    {
+                      "function": "minecraft:apply_bonus",
+                      "enchantment": "minecraft:fortune",
+                      "formula": "minecraft:ore_drops"
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "dinohatch:petrified_scale",
+                  "weight": 10,
+                  "functions": [
+                    {
+                      "function": "minecraft:apply_bonus",
+                      "enchantment": "minecraft:fortune",
+                      "formula": "minecraft:ore_drops"
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "dinohatch:ancient_heart",
+                  "weight": 5
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "dinohatch:dormant_dragon_egg",
+                  "weight": 3,
+                  "functions": [
+                    {
+                      "function": "dinohatch:random_egg_species"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "predicates": {
+                "minecraft:enchantments": [
+                  {
+                    "enchantments": "minecraft:silk_touch",
+                    "levels": {
+                      "min": 1
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "condition": "minecraft:table_bonus",
+          "enchantment": "minecraft:fortune",
+          "chances": [
+            0.0,
+            0.05,
+            0.1,
+            0.16
+          ]
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dinohatch:ancient_claw",
+          "weight": 35
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dinohatch:petrified_scale",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dinohatch:ancient_heart",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dinohatch:dormant_dragon_egg",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "dinohatch:random_egg_species"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

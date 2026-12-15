@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "ARA",
+    "IFI"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "A": "dinohatch:amber_shard",
+    "R": "minecraft:redstone_lamp",
+    "I": "minecraft:iron_block",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "dinohatch:incubator",
+    "count": 1
+  }
+}

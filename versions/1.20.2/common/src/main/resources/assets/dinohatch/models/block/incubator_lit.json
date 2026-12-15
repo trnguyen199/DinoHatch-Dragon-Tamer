@@ -1,0 +1,102 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "dinohatch:block/incubator_side",
+    "base_side": "dinohatch:block/incubator_side",
+    "base_front": "dinohatch:block/incubator_front_lit",
+    "base_top": "dinohatch:block/incubator_top",
+    "glass": "minecraft:block/glass"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        7,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base_front"
+        },
+        "south": {
+          "texture": "#base_side"
+        },
+        "west": {
+          "texture": "#base_side"
+        },
+        "east": {
+          "texture": "#base_side"
+        },
+        "up": {
+          "texture": "#base_top"
+        },
+        "down": {
+          "texture": "#base_top"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        7,
+        2
+      ],
+      "to": [
+        14,
+        15,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glass"
+        },
+        "south": {
+          "texture": "#glass"
+        },
+        "west": {
+          "texture": "#glass"
+        },
+        "east": {
+          "texture": "#glass"
+        },
+        "up": {
+          "texture": "#glass"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        15,
+        5
+      ],
+      "to": [
+        11,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base_top"
+        },
+        "south": {
+          "texture": "#base_top"
+        },
+        "west": {
+          "texture": "#base_top"
+        },
+        "east": {
+          "texture": "#base_top"
+        },
+        "up": {
+          "texture": "#base_top"
+        }
+      }
+    }
+  ]
+}

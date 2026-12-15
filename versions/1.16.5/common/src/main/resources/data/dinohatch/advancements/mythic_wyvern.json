@@ -1,0 +1,25 @@
+{
+  "parent": "dinohatch:incubator_master",
+  "display": {
+    "icon": {
+      "item": "dinohatch:ancient_heart"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.mythic_wyvern.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.mythic_wyvern.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "hatched_wyvern": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "dinohatch:ignis_wyvern"
+        }
+      }
+    }
+  }
+}

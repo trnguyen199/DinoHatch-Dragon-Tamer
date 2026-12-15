@@ -1,0 +1,49 @@
+plugins {
+    id 'java-library'
+    id 'net.minecraftforge.gradle' version '6.0.54' apply false
+}
+
+subprojects {
+    apply plugin: 'java-library'
+
+    group = project.maven_group
+    version = project.mod_version
+
+    java {
+        toolchain.languageVersion = JavaLanguageVersion.of(Integer.parseInt(project.java_version))
+    }
+
+    repositories {
+        mavenCentral()
+        maven {
+            name = 'Forge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+        maven {
+            name = 'Sponge / Mixin'
+            url = 'https://repo.spongepowered.org/repository/maven-public/'
+        }
+        maven {
+            name = 'GeckoLib'
+            url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+            content {
+                includeGroup('software.bernie.geckolib')
+                includeGroup('com.eliotlash.mclib')
+                includeGroup('com.eliotlash.molang')
+            }
+        }
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+    }
+}
+
+tasks.register('exportReleases', Copy) {
+    dependsOn ':forge:jar', ':forge:reobfJar'
+    from(project(':forge').layout.buildDirectory.dir('libs')) {
+        include '*.jar'
+        exclude '*-sources.jar', '*-javadoc.jar', '*-slim.jar'
+    }
+    into(file('../../releases'))
+}

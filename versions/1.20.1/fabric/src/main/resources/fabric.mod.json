@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "license": "${mod_license}",
+  "icon": "assets/dinohatch/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.dinohatch.mod.fabric.DinoHatchFabric"
+    ],
+    "client": [
+      "com.dinohatch.mod.fabric.client.DinoHatchFabricClient"
+    ]
+  },
+  "mixins": [
+    "dinohatch.fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "geckolib": ">=4.8"
+  }
+}

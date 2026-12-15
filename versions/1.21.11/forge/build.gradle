@@ -1,0 +1,90 @@
+plugins {
+    id 'net.minecraftforge.gradle'
+}
+
+base {
+    archivesName = "${mod_id}-forge-${minecraft_version}"
+}
+
+configurations {
+    commonJava { canBeResolved = true; canBeConsumed = false }
+    commonResources { canBeResolved = true; canBeConsumed = false }
+}
+
+repositories {
+    minecraft.mavenizer(repositories)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+}
+
+def testDirPath = rootProject.file('../../test').absolutePath
+
+minecraft {
+    mappings channel: 'official', version: project.minecraft_version
+
+    runs {
+        client {
+            workingDir.set(file('run'))
+            mods {
+                "${mod_id}" {
+                    source(sourceSets.main)
+                }
+            }
+            if (System.getProperty('dinohatch.visual_test') != null) {
+                systemProperty('dinohatch.visual_test', System.getProperty('dinohatch.visual_test'))
+                systemProperty('dinohatch.visual_tag', "${minecraft_version}-forge")
+                systemProperty('dinohatch.test_dir', testDirPath)
+            }
+        }
+        server {
+            workingDir.set(file('run'))
+            mods {
+                "${mod_id}" {
+                    source(sourceSets.main)
+                }
+            }
+            args('--nogui')
+        }
+    }
+}
+
+sourceSets.each {
+    def dir = layout.buildDirectory.dir("sourcesSets/$it.name")
+    it.output.resourcesDir = dir
+    it.java.destinationDirectory = dir
+}
+
+dependencies {
+    implementation minecraft.dependency("net.minecraftforge:forge:${forge_version}")
+    implementation "software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}"
+
+    compileOnly project(':common')
+    commonJava project(path: ':common', configuration: 'commonJava')
+    commonResources project(path: ':common', configuration: 'commonResources')
+}
+
+tasks.named('compileJava', JavaCompile) {
+    dependsOn configurations.commonJava
+    source(configurations.commonJava)
+}
+
+tasks.named('processResources', ProcessResources) {
+    dependsOn configurations.commonResources
+    from(configurations.commonResources)
+
+    def replaceProperties = [
+            minecraft_version : minecraft_version,
+            mod_id            : mod_id,
+            mod_name          : mod_name,
+            mod_license       : mod_license,
+            mod_version       : mod_version,
+            mod_author        : mod_author,
+            mod_description   : mod_description,
+            geckolib_version  : geckolib_version
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml']) {
+        expand replaceProperties
+    }
+    exclude('data/dinohatch/neoforge/**')
+}

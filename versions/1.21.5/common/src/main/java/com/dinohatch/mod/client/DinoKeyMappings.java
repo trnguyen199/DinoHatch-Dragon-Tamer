@@ -1,0 +1,23 @@
+package com.dinohatch.mod.client;
+
+import com.mojang.blaze3d.platform.InputConstants;
+import net.minecraft.client.KeyMapping;
+import org.lwjgl.glfw.GLFW;
+
+public class DinoKeyMappings {
+    public static final String CATEGORY = "key.categories.dinohatch";
+
+    public static final KeyMapping DESCEND = new KeyMapping(
+            "key.dinohatch.descend",
+            InputConstants.Type.KEYSYM,
+            GLFW.GLFW_KEY_X,
+            CATEGORY
+    );
+
+    public static final KeyMapping SKILL = new KeyMapping(
+            "key.dinohatch.skill",
+            InputConstants.Type.KEYSYM,
+            GLFW.GLFW_KEY_R,
+            CATEGORY
+    );
+}

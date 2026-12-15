@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "dinohatch:crushed_fossil"
+  },
+  "result": {
+    "id": "dinohatch:fossil_bone"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

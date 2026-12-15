@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#dinohatch:fossil_rich_biomes",
+  "features": "dinohatch:fossiliferous_ore_rich",
+  "step": "underground_ores"
+}

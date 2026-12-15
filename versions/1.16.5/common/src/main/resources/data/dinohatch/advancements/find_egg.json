@@ -1,0 +1,25 @@
+{
+  "parent": "dinohatch:prospector",
+  "display": {
+    "icon": {
+      "item": "dinohatch:dormant_dragon_egg"
+    },
+    "title": {
+      "translate": "advancement.dinohatch.find_egg.title"
+    },
+    "description": {
+      "translate": "advancement.dinohatch.find_egg.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "got_egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "item": "dinohatch:dormant_dragon_egg" }
+        ]
+      }
+    }
+  }
+}

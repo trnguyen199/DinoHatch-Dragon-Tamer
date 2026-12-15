@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+**/build/
+
+# Development and test runs
+run/
+runs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+
+# Logs
+*.log
+
+# Built distribution archives
+/releases/*.jar

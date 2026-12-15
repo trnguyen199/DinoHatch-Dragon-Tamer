@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "dinohatch:petrified_scale"
+    }
+  },
+  "result": {
+    "item": "dinohatch:petrified_leggings",
+    "count": 1
+  }
+}

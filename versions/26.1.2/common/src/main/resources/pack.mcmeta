@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "DinoHatch Resources",
+    "pack_format": 84,
+    "supported_formats": [64, 120],
+    "min_format": 64,
+    "max_format": 120
+  }
+}

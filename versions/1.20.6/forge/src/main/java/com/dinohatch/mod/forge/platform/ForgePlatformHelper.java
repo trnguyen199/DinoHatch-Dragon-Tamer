@@ -1,0 +1,98 @@
+package com.dinohatch.mod.forge.platform;
+
+import com.dinohatch.mod.forge.DinoHatchForge;
+import com.dinohatch.mod.platform.services.IPlatformHelper;
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.MenuProvider;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.Tier;
+import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.level.block.Block;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.loading.FMLLoader;
+import net.minecraftforge.fml.loading.FMLPaths;
+import net.minecraftforge.network.PacketDistributor;
+
+import java.nio.file.Path;
+import java.util.function.Supplier;
+
+public class ForgePlatformHelper implements IPlatformHelper {
+    @Override
+    public String getPlatformName() {
+        return "Forge";
+    }
+
+    @Override
+    public boolean isModLoaded(String modId) {
+        return ModList.get().isLoaded(modId);
+    }
+
+    @Override
+    public boolean isDevelopmentEnvironment() {
+        return FMLLoader.isProduction() == false;
+    }
+
+    @Override
+    public Path getConfigDir() {
+        return FMLPaths.CONFIGDIR.get();
+    }
+
+    @Override
+    public void openPosMenu(ServerPlayer player, MenuProvider provider, BlockPos pos) {
+        player.openMenu(provider, pos);
+    }
+
+    @Override
+    public void openEntityMenu(ServerPlayer player, MenuProvider provider, int entityId) {
+        player.openMenu(provider, buf -> buf.writeInt(entityId));
+    }
+
+    @Override
+    public void sendToServer(CustomPacketPayload payload) {
+        DinoHatchForge.CHANNEL.send(payload, PacketDistributor.SERVER.noArg());
+    }
+
+    @Override
+    public Tier createToolTier(TagKey<Block> incorrectBlocksForDrops, int uses, float speed,
+                               float attackDamageBonus, int enchantmentValue, Supplier<Ingredient> repairIngredient) {
+        return new Tier() {
+            @Override
+            public int getUses() {
+                return uses;
+            }
+
+            @Override
+            public float getSpeed() {
+                return speed;
+            }
+
+            @Override
+            public float getAttackDamageBonus() {
+                return attackDamageBonus;
+            }
+
+            @Override
+            public TagKey<Block> getIncorrectBlocksForDrops() {
+                return incorrectBlocksForDrops;
+            }
+
+            @Override
+            public int getEnchantmentValue() {
+                return enchantmentValue;
+            }
+
+            @Override
+            public Ingredient getRepairIngredient() {
+                return repairIngredient.get();
+            }
+        };
+    }
+
+    @Override
+    public CreativeModeTab.Builder createCreativeTabBuilder() {
+        return CreativeModeTab.builder();
+    }
+}

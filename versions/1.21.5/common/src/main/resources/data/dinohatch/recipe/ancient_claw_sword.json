@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "C",
+    "B"
+  ],
+  "key": {
+    "C": "dinohatch:ancient_claw",
+    "B": "dinohatch:fossil_bone"
+  },
+  "result": {
+    "id": "dinohatch:ancient_claw_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,59 @@
+package com.dinohatch.mod.common.item;
+
+import com.dinohatch.mod.common.component.DinoEggData;
+import com.dinohatch.mod.common.data.DinoSpecies;
+import net.minecraft.ChatFormatting;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.level.Level;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
+
+public class DormantEggItem extends Item {
+    public DormantEggItem(Properties properties) {
+        super(properties);
+    }
+
+    public static DinoEggData getEggData(ItemStack stack) {
+        return DinoEggData.readFromStack(stack);
+    }
+
+    public static ItemStack createWithSpecies(Item item, DinoSpecies species) {
+        ItemStack stack = new ItemStack(item);
+        DinoEggData.writeToStack(stack, DinoEggData.of(species));
+        return stack;
+    }
+
+    @Override
+    public InteractionResult useOn(UseOnContext context) {
+        if (context.getPlayer() != null && !context.getLevel().isClientSide) {
+            context.getPlayer().displayClientMessage(
+                    Component.translatable("message.dinohatch.dormant_egg_needs_incubator")
+                            .withStyle(ChatFormatting.GOLD),
+                    true
+            );
+        }
+        return InteractionResult.FAIL;
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
+        DinoEggData data = getEggData(stack);
+        DinoSpecies sp = data.species();
+        tooltipComponents.add(Component.translatable("tooltip.dinohatch.species",
+                Component.translatable("species.dinohatch." + sp.getId()))
+                .withStyle(ChatFormatting.AQUA));
+        tooltipComponents.add(Component.translatable("tooltip.dinohatch.rarity",
+                Component.translatable("rarity.dinohatch." + sp.getRarity().getId())
+                        .withStyle(sp.getRarity().getChatColor()))
+                .append(Component.literal(" (" + sp.getDropWeight() + "% | " + sp.getIncubationMultiplier() + "x)")
+                        .withStyle(ChatFormatting.GRAY)));
+        tooltipComponents.add(Component.translatable("tooltip.dinohatch.dormant_egg_hint")
+                .withStyle(ChatFormatting.GRAY));
+    }
+}
