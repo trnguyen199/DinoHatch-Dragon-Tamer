@@ -45,6 +45,15 @@ No 26.1, 26.1.1, or 26.2 build is currently included. Choose the Minecraft versi
 
 Download the DinoHatch JAR built for your loader and place it, along with its dependencies, in your Minecraft `mods` folder. Do not mix JARs made for different loaders.
 
+## Getting started
+
+1. Explore and mine fossil-bearing stone to discover fossils and dormant eggs.
+2. Place an Egg Incubator, open it, then put a Dormant Dragon Egg and fuel in their slots. The incubator accepts coal, charcoal, blaze powder, or an Amber Shard.
+3. When incubation is complete, take the Hatching Egg from the output slot and use it on the ground to place it.
+4. Wait for the egg to hatch. The hatchling bonds with the player who placed the egg and grows over time.
+5. Feed your creature food that matches its diet to restore hunger and health and help it grow. When it reaches adulthood, equip a Prehistoric Saddle, then right-click it with an empty hand to ride.
+6. Shift-right-click your tamed creature to open its menu. While mounted, use **R** for its skill and **X** to descend where supported; key bindings can be changed in Controls.
+
 ## Build from source
 
 Requirements: Java 21. Clone the repository and run the Gradle wrapper from the project root:
