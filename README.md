@@ -52,7 +52,11 @@ Download the DinoHatch JAR built for your loader and place it, along with its de
 3. When incubation is complete, take the Hatching Egg from the output slot and use it on the ground to place it.
 4. Wait for the egg to hatch. The hatchling bonds with the player who placed the egg and grows over time.
 5. Feed your creature food that matches its diet to restore hunger and health and help it grow. When it reaches adulthood, equip a Prehistoric Saddle, then right-click it with an empty hand to ride.
-6. Shift-right-click your tamed creature to open its menu. While mounted, use **R** for its skill and **X** to descend where supported; key bindings can be changed in Controls.
+6. Shift-right-click your tamed creature to open its menu.
+
+## Controls
+
+While mounted, press **R** to use your creature's skill or **X** to descend where supported. Change key bindings in Minecraft's **Controls** menu.
 
 ## Build from source
 
